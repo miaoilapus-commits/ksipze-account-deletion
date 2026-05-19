@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KSIPZE - Account & Data Deletion Request</title>
+<style>
+  :root {
+    --primary: #2563eb;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --bg: #f9fafb;
+    --card: #ffffff;
+    --border: #e5e7eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    color: var(--primary);
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 20px;
+  }
+  h2 {
+    font-size: 19px;
+    margin-top: 0;
+    margin-bottom: 14px;
+    border-left: 4px solid var(--primary);
+    padding-left: 12px;
+  }
+  ol, ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  .email-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-family: "SF Mono", Menlo, Consolas, monospace;
+    font-size: 15px;
+    word-break: break-all;
+    margin: 12px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    background: #f3f4f6;
+    font-weight: 600;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .badge-delete { background: #fee2e2; color: #b91c1c; }
+  .badge-keep   { background: #fef3c7; color: #92400e; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 32px;
+  }
+  .lang-switch {
+    text-align: right;
+    margin-bottom: 8px;
+  }
+  .lang-switch a {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="lang-switch">
+    <a href="#en">English</a> | <a href="#zh">中文</a>
+  </div>
+
+  <!-- ============ ENGLISH ============ -->
+  <section id="en">
+    <header>
+      <h1>KSIPZE Account & Data Deletion</h1>
+      <p class="subtitle">Request deletion of your KSIPZE account and associated data</p>
+    </header>
+
+    <div class="card">
+      <h2>App Information</h2>
+      <p><strong>App Name:</strong> KSIPZE</p>
+      <p><strong>Developer:</strong> KSIPZE</p>
+      <p><strong>Description:</strong> KSIPZE is a smart lighting control app that allows users to control RGB LED strips and other smart devices via Wi-Fi.</p>
+    </div>
+
+    <div class="card">
+      <h2>How to Request Account Deletion</h2>
+      <p>To request deletion of your KSIPZE account and all associated personal data, please follow these steps:</p>
+      <ol>
+        <li>Send an email to the address below from the email address registered to your KSIPZE account.</li>
+        <li>Use the subject line: <strong>"Account Deletion Request"</strong></li>
+        <li>Include the following in the email body:
+          <ul>
+            <li>Your registered email address or phone number</li>
+            <li>A brief confirmation that you want to permanently delete your account</li>
+          </ul>
+        </li>
+        <li>We will process your request within <strong>7 business days</strong> and send a confirmation email once completed.</li>
+      </ol>
+
+      <p><strong>Contact Email:</strong></p>
+      <div class="email-box">support@ksipze.com</div>
+      <p style="color: var(--muted); font-size: 13px;">
+        ⚠️ Please replace the email above with your actual support email before publishing.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Data That Will Be Deleted</h2>
+      <table>
+        <thead>
+          <tr><th>Data Type</th><th>Action</th><th>Retention Period</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Account profile (email, phone, username)</td><td><span class="badge badge-delete">Deleted</span></td><td>Immediately</td></tr>
+          <tr><td>Device binding records (smart lights, controllers)</td><td><span class="badge badge-delete">Deleted</span></td><td>Immediately</td></tr>
+          <tr><td>Scenes, schedules, and automation configurations</td><td><span class="badge badge-delete">Deleted</span></td><td>Immediately</td></tr>
+          <tr><td>Device usage logs and control history</td><td><span class="badge badge-delete">Deleted</span></td><td>Within 30 days</td></tr>
+          <tr><td>Push notification tokens</td><td><span class="badge badge-delete">Deleted</span></td><td>Immediately</td></tr>
+          <tr><td>Anonymized analytics & crash logs</td><td><span class="badge badge-keep">Retained</span></td><td>Up to 90 days (no personal identifiers)</td></tr>
+          <tr><td>Transaction records (if any, for legal compliance)</td><td><span class="badge badge-keep">Retained</span></td><td>As required by applicable law</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Important Notes</h2>
+      <ul>
+        <li>Account deletion is <strong>permanent and irreversible</strong>. You will lose access to all bound devices and configurations.</li>
+        <li>Before deletion, please unbind your smart devices in the app so they can be re-added later if needed.</li>
+        <li>If you only want to delete specific data (e.g., a single device record) without deleting your whole account, please mention that in your email.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 中文 ============ -->
+  <section id="zh" style="margin-top: 60px;">
+    <header>
+      <h1>KSIPZE 账号与数据删除</h1>
+      <p class="subtitle">申请删除您的 KSIPZE 账号及相关数据</p>
+    </header>
+
+    <div class="card">
+      <h2>应用信息</h2>
+      <p><strong>应用名称：</strong>KSIPZE</p>
+      <p><strong>开发者：</strong>KSIPZE</p>
+      <p><strong>简介：</strong>KSIPZE 是一款智能灯具控制应用，通过 Wi-Fi 控制 RGB 灯带等智能设备。</p>
+    </div>
+
+    <div class="card">
+      <h2>如何申请删除账号</h2>
+      <p>如需删除您的 KSIPZE 账号及全部相关个人数据，请按以下步骤操作：</p>
+      <ol>
+        <li>使用您 KSIPZE 账号绑定的邮箱，向下方邮箱地址发送一封邮件。</li>
+        <li>邮件主题填写：<strong>「申请删除账号」</strong></li>
+        <li>邮件正文包含以下信息：
+          <ul>
+            <li>您注册时使用的邮箱或手机号</li>
+            <li>确认您希望永久删除该账号</li>
+          </ul>
+        </li>
+        <li>我们将在 <strong>7 个工作日内</strong>处理您的请求，并通过邮件回复确认。</li>
+      </ol>
+
+      <p><strong>联系邮箱：support@ksipze.com</strong></p>
+      <div class="email-box">support@ksipze.com</div>
+    </div>
+
+    <div class="card">
+      <h2>将被删除的数据</h2>
+      <table>
+        <thead>
+          <tr><th>数据类型</th><th>处理方式</th><th>保留期限</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>账号资料（邮箱、手机号、用户名）</td><td><span class="badge badge-delete">删除</span></td><td>立即</td></tr>
+          <tr><td>设备绑定记录（智能灯、控制器等）</td><td><span class="badge badge-delete">删除</span></td><td>立即</td></tr>
+          <tr><td>场景、定时与自动化配置</td><td><span class="badge badge-delete">删除</span></td><td>立即</td></tr>
+          <tr><td>设备使用日志与控制历史</td><td><span class="badge badge-delete">删除</span></td><td>30 天内</td></tr>
+          <tr><td>推送通知 Token</td><td><span class="badge badge-delete">删除</span></td><td>立即</td></tr>
+          <tr><td>匿名化统计与崩溃日志</td><td><span class="badge badge-keep">保留</span></td><td>最长 90 天（不含个人标识）</td></tr>
+          <tr><td>交易记录（如有，用于法律合规）</td><td><span class="badge badge-keep">保留</span></td><td>按适用法律要求</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>重要提示</h2>
+      <ul>
+        <li>账号删除<strong>不可恢复</strong>，您将失去所有已绑定设备和配置的访问权限。</li>
+        <li>删除前请先在 App 中解绑您的智能设备，以便未来可重新绑定。</li>
+        <li>如果只想删除部分数据（如某个设备记录）而非整个账号，请在邮件中说明。</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 KSIPZE. All rights reserved.
+  </footer>
+</div>
+</body>
+</html>
